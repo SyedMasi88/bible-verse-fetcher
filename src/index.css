@@ -1,0 +1,99 @@
+:root {
+  --font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --primary-color: #ff6b6b;       /* lively red-pink */
+  --secondary-color: #6bffb8;     /* soft mint */
+  --accent-color: #ffca3a;        /* warm yellow */
+  --link-color: #4f46e5;          /* deep purple */
+  --link-hover: #7f8cff;          
+  --text-color: #1f2937;
+  --bg-gradient: linear-gradient(135deg, #fbc2eb, #a6c1ee); /* colorful gradient */
+  --btn-bg: #ff6b6b;
+  --btn-hover: #ff8787;
+  --btn-text: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-color);
+  background: var(--bg-gradient);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  transition: background 0.5s, color 0.3s;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+a {
+  font-weight: 500;
+  color: var(--link-color);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+a:hover {
+  color: var(--link-hover);
+}
+
+button {
+  border-radius: 12px;
+  border: none;
+  padding: 0.75em 1.5em;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+button:hover {
+  background-color: var(--btn-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(135deg, #2e0249, #5f0f40);
+    color: #f0f0f0;
+  }
+  h1 {
+    color: #ffca3a;
+  }
+  a {
+    color: #ff6b6b;
+  }
+  a:hover {
+    color: #ff8787;
+  }
+  button {
+    background-color: #ff6b6b;
+    color: #ffffff;
+  }
+  button:hover {
+    background-color: #ff8787;
+  }
+}
